@@ -735,7 +735,7 @@ button.btn {
 
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 1.5rem;
 }
 
@@ -861,6 +861,11 @@ button.btn {
     overflow: hidden;
     max-width: 950px;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+/* Separación entre proyectos en desarrollo */
+.wip-card + .wip-card {
+    margin-top: 2rem;
 }
 
 .wip-content {
@@ -1079,6 +1084,12 @@ button.btn {
     .about-inner {
         flex-direction: column-reverse;
         text-align: center;
+    }
+
+    /* El título de la ventana entra en una sola línea */
+    .title-text {
+        font-size: 0.72rem;
+        white-space: nowrap;
     }
 
     .wip-content {
